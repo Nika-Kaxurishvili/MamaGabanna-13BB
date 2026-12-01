@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 5fd1d6065c505f247b8325df6a7e892d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8631750974171967303
+    second: blue-splatter-1-1024x713_0
+  - first:
+      213: 1510036149823156339
+    second: blue-splatter-1-1024x713_1
+  - first:
+      213: 4211596227605724543
+    second: blue-splatter-1-1024x713_2
+  - first:
+      213: -3726335153588564127
+    second: blue-splatter-1-1024x713_3
+  - first:
+      213: 3734901359310616351
+    second: blue-splatter-1-1024x713_4
+  - first:
+      213: -3471243396194785929
+    second: blue-splatter-1-1024x713_5
+  - first:
+      213: -7870462787917712650
+    second: blue-splatter-1-1024x713_6
+  - first:
+      213: -1447814762260730720
+    second: blue-splatter-1-1024x713_7
+  - first:
+      213: -800924249006085279
+    second: blue-splatter-1-1024x713_8
+  - first:
+      213: 5242179209587669901
+    second: blue-splatter-1-1024x713_9
+  - first:
+      213: -3676931083499474324
+    second: blue-splatter-1-1024x713_10
+  - first:
+      213: 656864214204797115
+    second: blue-splatter-1-1024x713_11
+  - first:
+      213: -2514686420554558435
+    second: blue-splatter-1-1024x713_12
+  - first:
+      213: 212662899946988182
+    second: blue-splatter-1-1024x713_13
+  - first:
+      213: 7523243842052074191
+    second: blue-splatter-1-1024x713_14
+  - first:
+      213: 5714990423171739987
+    second: blue-splatter-1-1024x713_15
+  - first:
+      213: 7252111436660539320
+    second: blue-splatter-1-1024x713_16
+  - first:
+      213: 7558368628548390974
+    second: blue-splatter-1-1024x713_17
+  - first:
+      213: -3735223653883474578
+    second: blue-splatter-1-1024x713_18
+  - first:
+      213: 5284786949390924409
+    second: blue-splatter-1-1024x713_19
+  - first:
+      213: -2715482931717793455
+    second: blue-splatter-1-1024x713_20
+  - first:
+      213: -6274011315309860242
+    second: blue-splatter-1-1024x713_21
+  - first:
+      213: -6526552962525297199
+    second: blue-splatter-1-1024x713_22
+  - first:
+      213: -5491509306109220742
+    second: blue-splatter-1-1024x713_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_0
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 680
+        width: 9
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fe62d27c32ac770800000000000000
+      internalID: 8631750974171967303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_1
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 682
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3703534b0e9b4f410800000000000000
+      internalID: 1510036149823156339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_2
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 594
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d70db7478927a30800000000000000
+      internalID: 4211596227605724543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_3
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 606
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f8d48bbe5694cc0800000000000000
+      internalID: -3726335153588564127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_4
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 581
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1735d87ff805d330800000000000000
+      internalID: 3734901359310616351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_5
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 588
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775a3e8c58aa3dfc0800000000000000
+      internalID: -3471243396194785929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 555
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2fb3c3bcf76c290800000000000000
+      internalID: -7870462787917712650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_7
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 97
+        width: 533
+        height: 464
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ace1e2052458ebe0800000000000000
+      internalID: -1447814762260730720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_8
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 535
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16beef593ab82e4f0800000000000000
+      internalID: -800924249006085279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_9
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 479
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b39648736ffb840800000000000000
+      internalID: 5242179209587669901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_10
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 463
+        width: 59
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62fb6829aae8fcc0800000000000000
+      internalID: -3676931083499474324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_11
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 384
+        width: 63
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0d759c586ad1900800000000000000
+      internalID: 656864214204797115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_12
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 332
+        width: 54
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14d85d160a0a1dd0800000000000000
+      internalID: -2514686420554558435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_13
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 350
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692ae30e7c783f200800000000000000
+      internalID: 212662899946988182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_14
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 329
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcaa82c1a6ee76860800000000000000
+      internalID: 7523243842052074191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_15
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 291
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35139e3b289bf4f40800000000000000
+      internalID: 5714990423171739987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_16
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 259
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bff2b5adeca4a460800000000000000
+      internalID: 7252111436660539320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_17
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 258
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e305512c838b4e860800000000000000
+      internalID: 7558368628548390974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_18
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 211
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d83a970e1d92cc0800000000000000
+      internalID: -3735223653883474578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_19
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 158
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97af0100bb5575940800000000000000
+      internalID: 5284786949390924409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_20
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 100
+        width: 71
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159135d29aaa05ad0800000000000000
+      internalID: -2715482931717793455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_21
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 0
+        width: 10
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6aac2a23fb3ee8a0800000000000000
+      internalID: -6274011315309860242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_22
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 81
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d508e4e8a60d65a0800000000000000
+      internalID: -6526552962525297199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue-splatter-1-1024x713_23
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 86
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78ab90a16d3ac3b0800000000000000
+      internalID: -5491509306109220742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 790e7153452c410408d370f92fd76931
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      blue-splatter-1-1024x713_0: 8631750974171967303
+      blue-splatter-1-1024x713_1: 1510036149823156339
+      blue-splatter-1-1024x713_10: -3676931083499474324
+      blue-splatter-1-1024x713_11: 656864214204797115
+      blue-splatter-1-1024x713_12: -2514686420554558435
+      blue-splatter-1-1024x713_13: 212662899946988182
+      blue-splatter-1-1024x713_14: 7523243842052074191
+      blue-splatter-1-1024x713_15: 5714990423171739987
+      blue-splatter-1-1024x713_16: 7252111436660539320
+      blue-splatter-1-1024x713_17: 7558368628548390974
+      blue-splatter-1-1024x713_18: -3735223653883474578
+      blue-splatter-1-1024x713_19: 5284786949390924409
+      blue-splatter-1-1024x713_2: 4211596227605724543
+      blue-splatter-1-1024x713_20: -2715482931717793455
+      blue-splatter-1-1024x713_21: -6274011315309860242
+      blue-splatter-1-1024x713_22: -6526552962525297199
+      blue-splatter-1-1024x713_23: -5491509306109220742
+      blue-splatter-1-1024x713_3: -3726335153588564127
+      blue-splatter-1-1024x713_4: 3734901359310616351
+      blue-splatter-1-1024x713_5: -3471243396194785929
+      blue-splatter-1-1024x713_6: -7870462787917712650
+      blue-splatter-1-1024x713_7: -1447814762260730720
+      blue-splatter-1-1024x713_8: -800924249006085279
+      blue-splatter-1-1024x713_9: 5242179209587669901
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

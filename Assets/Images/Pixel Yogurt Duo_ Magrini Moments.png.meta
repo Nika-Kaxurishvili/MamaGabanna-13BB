@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: e8aee2fc918a02541bf30f61dd4ade68
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5221144002946042483
+    second: Pixel Yogurt Duo_ Magrini Moments_0
+  - first:
+      213: -281643142605263277
+    second: Pixel Yogurt Duo_ Magrini Moments_1
+  - first:
+      213: 4692012162297839819
+    second: Pixel Yogurt Duo_ Magrini Moments_2
+  - first:
+      213: 3743363955849380597
+    second: Pixel Yogurt Duo_ Magrini Moments_3
+  - first:
+      213: -3483566084040777272
+    second: Pixel Yogurt Duo_ Magrini Moments_4
+  - first:
+      213: -8816343330876314990
+    second: Pixel Yogurt Duo_ Magrini Moments_5
+  - first:
+      213: 339497839648287146
+    second: Pixel Yogurt Duo_ Magrini Moments_6
+  - first:
+      213: -7154613375759564744
+    second: Pixel Yogurt Duo_ Magrini Moments_7
+  - first:
+      213: -5645738343647161088
+    second: Pixel Yogurt Duo_ Magrini Moments_8
+  - first:
+      213: 6219546661050516972
+    second: Pixel Yogurt Duo_ Magrini Moments_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Yogurt Duo_ Magrini Moments_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 27
+        width: 813
+        height: 997
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d857d3f2135ca87b0800000000000000
+      internalID: -5221144002946042483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Yogurt Duo_ Magrini Moments_1
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 30
+        width: 689
+        height: 994
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ea693dd07671cf0800000000000000
+      internalID: -281643142605263277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Yogurt Duo_ Magrini Moments_2
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 503
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc04397c3306d1140800000000000000
+      internalID: 4692012162297839819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Yogurt Duo_ Magrini Moments_3
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 483
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f247654fa913f330800000000000000
+      internalID: 3743363955849380597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Yogurt Duo_ Magrini Moments_4
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 479
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1a6217a13e7afc0800000000000000
+      internalID: -3483566084040777272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Yogurt Duo_ Magrini Moments_5
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 452
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29aab39937e06a580800000000000000
+      internalID: -8816343330876314990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Yogurt Duo_ Magrini Moments_6
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 463
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9af368c7326b400800000000000000
+      internalID: 339497839648287146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Yogurt Duo_ Magrini Moments_7
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 431
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830c790aa05b5bc90800000000000000
+      internalID: -7154613375759564744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Yogurt Duo_ Magrini Moments_8
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 201
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005db1c83ee46a1b0800000000000000
+      internalID: -5645738343647161088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Yogurt Duo_ Magrini Moments_9
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 183
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce502e35cb4405650800000000000000
+      internalID: 6219546661050516972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Yogurt Duo_ Magrini Moments_0: -5221144002946042483
+      Pixel Yogurt Duo_ Magrini Moments_1: -281643142605263277
+      Pixel Yogurt Duo_ Magrini Moments_2: 4692012162297839819
+      Pixel Yogurt Duo_ Magrini Moments_3: 3743363955849380597
+      Pixel Yogurt Duo_ Magrini Moments_4: -3483566084040777272
+      Pixel Yogurt Duo_ Magrini Moments_5: -8816343330876314990
+      Pixel Yogurt Duo_ Magrini Moments_6: 339497839648287146
+      Pixel Yogurt Duo_ Magrini Moments_7: -7154613375759564744
+      Pixel Yogurt Duo_ Magrini Moments_8: -5645738343647161088
+      Pixel Yogurt Duo_ Magrini Moments_9: 6219546661050516972
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
